@@ -22,8 +22,7 @@ An end-to-end Machine Learning application that predicts customer churn using de
 
 # 🚀 Live Demo
 
-> **Live Application:**  
-> **🔗 [(https://customers-churn-prediction-system.streamlit.app/)]**
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Streamlit-red?style=for-the-badge)](https://customers-churn-prediction-system.streamlit.app/)
 
 ---
 
