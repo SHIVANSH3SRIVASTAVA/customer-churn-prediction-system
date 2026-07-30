@@ -23,13 +23,7 @@ An end-to-end Machine Learning application that predicts customer churn using de
 # 🚀 Live Demo
 
 > **Live Application:**  
-> **🔗 Coming Soon...** *(Paste your deployed Streamlit URL here after deployment.)*
-
-Example:
-
-```
-https://your-app-name.streamlit.app
-```
+> **🔗 [(https://customers-churn-prediction-system.streamlit.app/)]**
 
 ---
 
